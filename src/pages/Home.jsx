@@ -148,7 +148,7 @@ const Home = () => {
                 <Link to="/love-letter" aria-label={home.notesButton} className="flex items-center gap-2 md:text-[1rem] text-sm">
                   <EnvelopeIcon />
                   <span>
-                    <span className="btn-prefix">From </span>{sender.name}
+                    <span className="btn-prefix">From </span>{sender.shortName}
                   </span>
                 </Link>
               </div>

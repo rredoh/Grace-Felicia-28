@@ -29,17 +29,18 @@ import mewmew from '../assets/mewmew.gif';
  * ------------------------------------------------------------------------ */
 
 export const person = {
-  name: 'Trisha',
-  shortName: 'Trish',
-  age: 18,
-  birthday: '19 November',
+  name: 'Grace',
+  shortName: 'Grace',
+  age: 28,
+  birthday: '16 December',
   photo: portrait,
-  photoAlt: 'A portrait of Trisha',
+  photoAlt: 'A portrait of Grace',
 };
 
 export const sender = {
-  name: 'Rexon',
-  signature: 'Your Best Friend, Rexon',
+  name: 'Caesar, Redo, Huub & Pascal',
+  shortName: 'all of us',
+  signature: 'With love, Caesar, Redo, Huub & Pascal',
 };
 
 /* ---------------------------------------------------------------------------
@@ -47,16 +48,16 @@ export const sender = {
  * ------------------------------------------------------------------------ */
 
 export const littleLetter = {
-  from: 'Rajib',
-  date: '19 · 11 · 2026',
-  greeting: `My dearest ${person.name},`,
+  from: 'Caesar, Redo, Huub & Pascal',
+  date: '16 · 12 · 2026',
+  greeting: `Dear ${person.name},`,
   paragraphs: [
-    'Happy 18th birthday! I hope this little letter finds you smiling in that way that makes every room feel warmer.',
-    'Thank you for being the softest, bravest, most ridiculous part of my days. You turn ordinary moments into stories I want to keep forever.',
-    'May this year be gentle with your heart, loud with your laughter, and full of every little thing you quietly wish for.',
+    `Happy ${person.age}th birthday from all of us! We hope this little corner of the internet finds you smiling.`,
+    'This is a small gift from Caesar, Redo, Huub and Pascal — a collection of notes, memories and wishes to celebrate you properly.',
+    'May this year be gentle, generous, and full of the people and things you love most.',
   ],
-  closing: 'Always in your corner,',
-  signature: 'Rajib',
+  closing: 'With love from your friends,',
+  signature: 'Caesar, Redo, Huub & Pascal',
   stamp,
 };
 
@@ -67,13 +68,14 @@ export const littleLetter = {
 export const bigLetter = {
   coverTo: `Dear ${person.name}`,
   coverTitle: 'Happy Birthday!',
-  coverSubtitle: 'A purr-fect message just for you... 💌',
-  heading: 'To You!',
+  coverSubtitle: 'A little something from all of us... 💌',
+  heading: 'To Grace!',
   paragraphs: [
     `Happy Birthday, ${person.name} ❤️`,
-    'From the moment we met, something in my life shifted — like the universe quietly guiding me toward someone meant for me. You brought warmth into the parts of me I didn’t even know were cold, and you expanded my days with a dimension I can only call my own.',
-    'On your birthday, I just want you to know this: I want you with me in every chapter, every storm, every sunshine, every tomorrow. No matter what comes, I’ll be on your side — always. I’ll choose you, protect you, stand with you, and love you in ways that remind you you’re never alone.',
-    'You’re not just another year older today… you’re the reason my life feels softer, brighter, and endlessly worth living. Happy Birthday.',
+    'This little book is from all of us — Caesar, Redo, Huub and Pascal — put together because we wanted to mark the day properly.',
+    'We do have plenty of reasons to celebrate you: your warmth, your humour, and the way you make people feel at home.',
+    'Consider this the first page of a scrapbook we will keep adding to. For now: good food, good company, and a birthday that treats you as well as you treat everyone else.',
+    'Here is to a year full of the things that make you light up. Happy Birthday, Grace.',
   ],
   signature: sender.signature,
 };
@@ -83,14 +85,14 @@ export const bigLetter = {
  * ------------------------------------------------------------------------ */
 
 export const loveNotes = [
-  'Wish you the happiest birthday',
-  'One picture from you can change my whole day, my whole mood, my whole heartbeat.',
-  'Even through screens and pixels, your laugh reaches me like sunlight through a window — warm, real, and impossible to forget.',
-  'Every notification from you feels like a heartbeat whispering, I’m here, and I love you.',
-  'Our messages might travel through wires, but every word you send lands straight in my heart.',
-  'Ever since we met, my heart knew where it wanted to stay — with you, in every soft moment, every smile, every quiet piece of forever.',
-  'You turned an ordinary day into a memory my heart refuses to forget. Since then, every moment with you has felt softer, brighter, and filled with a kind of peace only you bring.',
-  'Since our first conversation, you’ve been the quiet spark that changed my world, turning ordinary days into moments that feel beautifully meant to be.',
+  'Happy birthday, Grace — from all four of us.',
+  'Thank you for the laughs, the good company, and the way you make a room feel easy.',
+  'We hope this year brings you more of whatever makes you smile.',
+  'A group gift felt right: one big wish from all of us instead of four small ones.',
+  'Here is to another year of good food, better stories, and plans we actually keep.',
+  'You have a way of making ordinary days feel worth remembering.',
+  'May this year be kind to you — and may we get to celebrate plenty more of them with you.',
+  'Happy birthday from Caesar, Redo, Huub and Pascal. We are glad you are in our lives.',
 ];
 
 /* ---------------------------------------------------------------------------
@@ -102,7 +104,7 @@ export const home = {
   date: person.birthday,
   letterButton: `Click Here ${person.name}`,
   notesButton: `From ${sender.name}`,
-  scrapbookLabel: 'Our Scrapbook',
+  scrapbookLabel: `Grace's Scrapbook`,
 };
 
 /* ---------------------------------------------------------------------------
@@ -113,23 +115,23 @@ export const memories = [
   {
     title: 'The first hello',
     date: 'Where it all began',
-    caption: 'A simple hello that quietly turned into the best part of my days.',
+    caption: 'A simple hello that quietly turned into plenty of good stories.',
     image: person.photo,
     imageAlt: person.photoAlt,
     imageFit: 'cover',
   },
   {
     title: 'Late-night talks',
-    date: '2 a.m. club',
+    date: 'The group chat',
     caption: 'Conversations that never felt long enough, even when the sun came up.',
     image: mewmew,
     imageAlt: 'A tiny cat holding a heart',
     imageFit: 'contain',
   },
   {
-    title: 'You + me',
+    title: 'You + us',
     date: 'Our favourite equation',
-    caption: 'Two little cats, one very big feeling. It has always been us.',
+    caption: 'Two little cats, one very big friendship. It has always been us.',
     image: '/stickers/cat-hugging.webp',
     imageAlt: 'Two kittens hugging',
     imageFit: 'contain',
@@ -137,7 +139,7 @@ export const memories = [
   {
     title: 'Flowers for you',
     date: 'Just because',
-    caption: 'A tiny bouquet for the girl who makes absolutely everything bloom.',
+    caption: 'A tiny bouquet for the person who makes everything a little brighter.',
     image: '/stickers/sticker-3.webp',
     imageAlt: 'Pressed flower bouquet sticker',
     imageFit: 'contain',
@@ -145,7 +147,7 @@ export const memories = [
   {
     title: 'The little things',
     date: 'Kept on purpose',
-    caption: 'Songs, screenshots, inside jokes, and moments I kept because they were ours.',
+    caption: 'Songs, screenshots, inside jokes, and moments we kept because they were ours.',
     image: heartLetter,
     imageAlt: 'A fabric heart with a stitched arrow',
     imageFit: 'cover',
@@ -166,29 +168,67 @@ export const memories = [
 
 export const timeline = [
   {
-    date: 'Day one',
-    title: 'The first hello',
-    text: 'One message. No idea that it would become the start of something I would want to remember forever.',
+    date: 'Where it started',
+    title: 'The four of us',
+    text: 'Four friends, one street corner, and the first of many photos together.',
+    image: '/photos/four-guys.jpg',
+    imageAlt: 'The four of us grinning for a selfie on a city street',
   },
   {
-    date: 'Soon after',
-    title: 'The first real laugh',
-    text: 'The kind of laugh that makes you forget what you were worried about. I knew I wanted more of that sound.',
+    date: '17 Jan 2026',
+    title: 'Protein bars at the gym',
+    text: 'A workout, a selfie, and the ceremonial post-gym protein bar.',
+    image: '/photos/gym-night.jpg',
+    imageAlt: 'The three of us at the gym holding up protein bars',
   },
   {
-    date: 'Somewhere in between',
-    title: 'The late-night calls',
-    text: 'Sleepy voices, silly stories, and promises to talk tomorrow. Somehow, midnight became my favourite time zone.',
+    date: '17 Feb 2026',
+    title: 'Co-op on the couch',
+    text: 'Four people, one sofa, and a blanket that clearly belonged to Grace.',
+    image: '/photos/couch-gaming.jpg',
+    imageAlt: 'The four of us squeezed onto a couch playing games',
   },
   {
-    date: 'A favourite chapter',
-    title: 'The first “I love you”',
-    text: 'Three little words that made the whole world feel quieter, warmer, and a lot more like home.',
+    date: '21 Feb 2026 · 1pm',
+    title: 'Dressed for the occasion',
+    text: 'Suits, a tiara and a microphone — one of those nights that deserved a photo.',
+    image: '/photos/gala-night.jpg',
+    imageAlt: 'Grace in a gown and tiara with two of us in suits holding a microphone',
+  },
+  {
+    date: '21 Feb 2026 · 8pm',
+    title: 'Ramen to finish the day',
+    text: 'Straight from the fancy clothes to a ramen table and the kind of dinner that runs long.',
+    image: '/photos/ramen-night.jpg',
+    imageAlt: 'The four of us at a ramen restaurant table',
+  },
+  {
+    date: '4 Mar 2026',
+    title: 'Ice cream in the car park',
+    text: 'Popsicles in the parking lot, eaten before they could melt.',
+    image: '/photos/ice-cream.jpg',
+    imageAlt: 'The three of us holding ice creams outside a shopping centre',
+  },
+  {
+    date: '17 Sep 2026',
+    title: 'Met this husky',
+    text: 'A husky on the street decided we were worth stopping for.',
+    image: '/photos/street-husky.jpg',
+    imageAlt: 'Us on the pavement with a big husky on a lead',
+  },
+  {
+    date: '25 Oct 2026',
+    title: 'Husky on the train',
+    text: 'Still not over the dog. He got a whole seat and everything.',
+    image: '/photos/train-husky.jpg',
+    imageAlt: 'Grace cuddling the husky on the train while one of us pouts for the camera',
   },
   {
     date: person.birthday,
     title: `Today — your ${person.age}th birthday`,
-    text: 'And here we are: celebrating you, the person who made all of these little moments add up to something beautiful.',
+    text: 'Cake on the table and the people who love you around it.',
+    image: '/photos/dinner-table.jpg',
+    imageAlt: 'The five of us around a dinner table after a meal',
     highlight: true,
   },
 ];
@@ -199,24 +239,24 @@ export const timeline = [
 
 export const reasons = [
   {
-    front: 'Your smile',
-    back: 'It arrives before you even say a word — and somehow fixes the whole day.',
+    front: 'Your warmth',
+    back: 'You make people feel welcome without making a fuss about it.',
   },
   {
     front: 'Your laugh',
-    back: 'Loud, ridiculous, contagious. My favourite sound in any room.',
+    back: 'Loud, ridiculous, contagious. The room is better when it happens.',
   },
   {
     front: 'Your kindness',
     back: 'You notice the little things people need before they even ask.',
   },
   {
-    front: 'Your strength',
-    back: 'You keep going, keep growing, keep becoming — and you make it look beautiful.',
+    front: 'Your honesty',
+    back: 'You say the real thing, kindly — and people always know where they stand with you.',
   },
   {
-    front: 'Your presence',
-    back: 'Everything feels calmer, softer, and a little more like home when you are around.',
+    front: 'Your company',
+    back: 'Everything is easier and more fun when you are around.',
   },
   {
     front: 'Your dreams',
@@ -225,13 +265,13 @@ export const reasons = [
 ];
 
 export const wishes = [
-  'A year full of soft mornings, good coffee, and zero skipped desserts.',
+  'A year full of good mornings, good coffee, and zero skipped desserts.',
   'The courage to chase the things that make your eyes light up.',
   'People who love you loudly, exactly as you are.',
   'A hundred tiny moments that make you feel ridiculously lucky.',
   'Every door you knock on opening into something better than you imagined.',
   'A life that feels as beautiful as the way you make other people feel.',
-  'More laughter than your ribs can handle, and someone always there to catch you.',
+  'More laughter than your ribs can handle, and friends who are always up for the next plan.',
   'A front-row seat to every dream you have been quietly working toward.',
 ];
 
@@ -240,8 +280,8 @@ export const wishes = [
  * ------------------------------------------------------------------------ */
 
 export const scrapbook = {
-  title: 'Our Scrapbook',
+  title: `Grace's Scrapbook`,
   intro:
-    'Some people are made of moments. This is a handful of mine with you — the memories, the tiny milestones, the wishes, and the stickers I could not resist.',
-  footer: 'Made with love, a little bit of code, and far too many stickers.',
+    'Some people are made of moments. This is a handful of ours with you — the memories, the tiny milestones, the wishes, and the stickers we could not resist.',
+  footer: 'Made with love, a little bit of code, and far too many stickers — from Caesar, Redo, Huub and Pascal.',
 };

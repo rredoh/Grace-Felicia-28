@@ -36,25 +36,12 @@ const TIMELINE_STICKERS = [
 ]
 
 const MEMORY_ROTATIONS = [-3, 2.4, -1.6, 3, -2.2, 1.8]
-const STICKER_ROTATIONS = [-6, 4, -3, 6, -5, 3, -2, 5]
-
-const STICKER_WALL = [
-  { src: '/stickers/sticker-1.webp', caption: 'A rose for you' },
-  { src: '/stickers/sticker-2.webp', caption: 'One gold star' },
-  { src: '/stickers/sticker-3.webp', caption: 'Pressed flowers' },
-  { src: '/stickers/sticker-4.webp', caption: 'Paper heart' },
-  { src: '/stickers/sticker-5.webp', caption: 'A blue butterfly' },
-  { src: '/stickers/sticker-6.webp', caption: 'Lavender, just because' },
-  { src: '/stickers/cat-hugging.webp', caption: 'The two of us' },
-  { src: '/stickers/cat-glasses.webp', caption: 'Main-character energy' },
-]
 
 const NAV_ITEMS = [
   { id: 'memories', label: 'Memories' },
   { id: 'timeline', label: 'Timeline' },
   { id: 'reasons', label: 'Reasons' },
   { id: 'wish-jar', label: 'Wish Jar' },
-  { id: 'sticker-wall', label: 'Stickers' },
 ]
 
 const SECTIONS = {
@@ -80,11 +67,6 @@ const SECTIONS = {
     button: 'Draw a wish',
     buttonAgain: 'Draw another wish',
     ariaLabel: 'Draw a birthday wish',
-  },
-  stickers: {
-    kicker: '05 — The sticker wall',
-    title: 'A few more things I saved for you',
-    subtitle: 'Flowers, stars, butterflies, and two cats who clearly know what love is.',
   },
 }
 
@@ -417,6 +399,11 @@ const Scrapbook = () => {
                   </svg>
                 </span>
                 <div className="timeline-card">
+                  {item.image && (
+                    <figure className="timeline-photo">
+                      <img src={item.image} alt={item.imageAlt || item.title} loading="lazy" decoding="async" />
+                    </figure>
+                  )}
                   <span className="timeline-date">{item.date}</span>
                   <h3>{item.title}</h3>
                   <p>{item.text}</p>
@@ -506,24 +493,6 @@ const Scrapbook = () => {
 
             <span className="wish-count">{wishes.length} little wishes inside</span>
           </div>
-        </div>
-      </section>
-
-      <section className="scrapbook-section" aria-labelledby="sticker-wall-title">
-        <span id="sticker-wall" className="scrapbook-anchor" aria-hidden="true"></span>
-        <SectionHeading id="sticker-wall-title" {...SECTIONS.stickers} />
-
-        <div className="sticker-wall" data-reveal>
-          {STICKER_WALL.map((sticker, index) => (
-            <figure
-              className="sticker-tile"
-              key={sticker.src}
-              style={{ '--rotate': `${STICKER_ROTATIONS[index % STICKER_ROTATIONS.length]}deg` }}
-            >
-              <img src={sticker.src} alt="" loading="lazy" />
-              <figcaption>{sticker.caption}</figcaption>
-            </figure>
-          ))}
         </div>
       </section>
 
