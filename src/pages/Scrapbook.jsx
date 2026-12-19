@@ -406,7 +406,6 @@ const Scrapbook = () => {
                   )}
                   <span className="timeline-date">{item.date}</span>
                   <h3>{item.title}</h3>
-                  <p>{item.text}</p>
                 </div>
                 <img
                   className="timeline-sticker"
