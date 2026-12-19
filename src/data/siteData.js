@@ -49,12 +49,12 @@ export const littleLetter = {
   date: '16 · 12 · 2026',
   greeting: `Dear ${person.name},`,
   paragraphs: [
-    `Happy ${person.age}th birthday from all of us! We hope this little corner of the internet finds you smiling.`,
-    'This is a small gift from Caesar, Redo, Huub and Pascal — a collection of notes, memories and wishes to celebrate you properly.',
-    'May this year be gentle, generous, and full of the people and things you love most.',
+    `Happy ${person.age}th birthday from all of us!`,
+    `Agaisnt all the drama and odds, we managed to bring you this. It has been a good year and we really enjoyed our time together with you.`,
+    `May this year be gentle, generous, and full of the people and things you love most.`,
   ],
-  closing: 'With love from your friends,',
-  signature: 'Caesar, Redo, Huub & Pascal',
+  closing: 'With love,',
+  signature: 'Caesar, Redo, Huub, Pascal',
   stamp,
 };
 
@@ -194,7 +194,7 @@ export const timeline = [
   },
   {
     date: person.birthday,
-    title: `Today — your ${person.age}th birthday`,
+    title: `Your ${person.age}th birthday`,
     highlight: true,
   },
 ];
