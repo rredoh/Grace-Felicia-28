@@ -3,7 +3,7 @@
  *  siteData.js — the only file you need to edit to personalise this website.
  * ============================================================================
  *
- *  Change the names, date, photos, letters, memories and wishes below.
+ *  Change the names, date, photos, letters and memories below.
  *  Layout, colours, stickers and animation timings are fixed in the components,
  *  so you do not need to touch them unless you want to redesign something.
  *
@@ -11,7 +11,7 @@
  *   1. Update `person` and `sender`.
  *   2. Replace the photo in `src/assets/orihime.jpg` (or change `person.photo`).
  *   3. Rewrite `littleLetter`, `bigLetter` and `loveNotes`.
- *   4. Edit `memories`, `timeline`, `reasons` and `wishes`.
+ *   4. Edit `memories` and `timeline`.
  *   5. Optionally change `scrapbook.title` and `scrapbook.intro`.
  *
  *  Sticker / paper artwork lives in `public/stickers/`. If you replace those
@@ -21,8 +21,6 @@
 
 import portrait from '../assets/orihime.jpg';
 import stamp from '../assets/love.png';
-import heartLetter from '../assets/heart_letter.png';
-import mewmew from '../assets/mewmew.gif';
 
 /* ---------------------------------------------------------------------------
  * 1. The people
@@ -113,52 +111,26 @@ export const home = {
 
 export const memories = [
   {
-    title: 'The first hello',
-    date: 'Where it all began',
-    caption: 'A simple hello that quietly turned into plenty of good stories.',
-    image: person.photo,
-    imageAlt: person.photoAlt,
+    title: "New Year's Eve",
+    date: 'Hello, new year',
+    image: "/photos/new-year's-eve.jpeg",
+    imageAlt: 'Grace, Redo and Caesar grinning under fireworks at night',
+    imageFit: 'cover',
+    imagePosition: 'center 62%',
+  },
+  {
+    title: 'Resident Evil 9 night',
+    date: 'Game night',
+    image: '/photos/re9-game-night.jpeg',
+    imageAlt: 'Grace, Caesar and Redo on the couch with a PS5 controller and peace signs',
     imageFit: 'cover',
   },
   {
-    title: 'Late-night talks',
-    date: 'The group chat',
-    caption: 'Conversations that never felt long enough, even when the sun came up.',
-    image: mewmew,
-    imageAlt: 'A tiny cat holding a heart',
-    imageFit: 'contain',
-  },
-  {
-    title: 'You + us',
-    date: 'Our favourite equation',
-    caption: 'Two little cats, one very big friendship. It has always been us.',
-    image: '/stickers/cat-hugging.webp',
-    imageAlt: 'Two kittens hugging',
-    imageFit: 'contain',
-  },
-  {
-    title: 'Flowers for you',
-    date: 'Just because',
-    caption: 'A tiny bouquet for the person who makes everything a little brighter.',
-    image: '/stickers/sticker-3.webp',
-    imageAlt: 'Pressed flower bouquet sticker',
-    imageFit: 'contain',
-  },
-  {
-    title: 'The little things',
-    date: 'Kept on purpose',
-    caption: 'Songs, screenshots, inside jokes, and moments we kept because they were ours.',
-    image: heartLetter,
-    imageAlt: 'A fabric heart with a stitched arrow',
+    title: 'Resident Evil 9 dinner',
+    date: 'Dinner break',
+    image: '/photos/re-9-game-dinner.jpeg',
+    imageAlt: 'Grace, Caesar and Redo around a dinner table before game night',
     imageFit: 'cover',
-  },
-  {
-    title: 'Your main-character era',
-    date: `Turning ${person.age}`,
-    caption: 'Glasses on, peace sign up, absolutely unstoppable. The world is yours.',
-    image: '/stickers/cat-glasses.webp',
-    imageAlt: 'A cat wearing glasses and a bow',
-    imageFit: 'contain',
   },
 ];
 
@@ -229,54 +201,12 @@ export const timeline = [
 ];
 
 /* ---------------------------------------------------------------------------
- * 8. Scrapbook: reasons + wish jar
- * ------------------------------------------------------------------------ */
-
-export const reasons = [
-  {
-    front: 'Your warmth',
-    back: 'You make people feel welcome without making a fuss about it.',
-  },
-  {
-    front: 'Your laugh',
-    back: 'Loud, ridiculous, contagious. The room is better when it happens.',
-  },
-  {
-    front: 'Your kindness',
-    back: 'You notice the little things people need before they even ask.',
-  },
-  {
-    front: 'Your honesty',
-    back: 'You say the real thing, kindly — and people always know where they stand with you.',
-  },
-  {
-    front: 'Your company',
-    back: 'Everything is easier and more fun when you are around.',
-  },
-  {
-    front: 'Your dreams',
-    back: 'The way you light up when you talk about them is proof that the future is lucky to have you.',
-  },
-];
-
-export const wishes = [
-  'A year full of good mornings, good coffee, and zero skipped desserts.',
-  'The courage to chase the things that make your eyes light up.',
-  'People who love you loudly, exactly as you are.',
-  'A hundred tiny moments that make you feel ridiculously lucky.',
-  'Every door you knock on opening into something better than you imagined.',
-  'A life that feels as beautiful as the way you make other people feel.',
-  'More laughter than your ribs can handle, and friends who are always up for the next plan.',
-  'A front-row seat to every dream you have been quietly working toward.',
-];
-
-/* ---------------------------------------------------------------------------
- * 9. Scrapbook: page copy
+ * 8. Scrapbook: page copy
  * ------------------------------------------------------------------------ */
 
 export const scrapbook = {
   title: `Grace's Scrapbook`,
   intro:
-    'Some people are made of moments. This is a handful of ours with you — the memories, the tiny milestones, the wishes, and the stickers we could not resist.',
-  footer: 'Made with love, a little bit of code, and far too many stickers — from Caesar, Redo, Huub and Pascal.',
+    'Some people are made of moments. This is a handful of ours with you',
+  footer: 'Made with love and a little bit of code — from Caesar, Redo, Huub and Pascal.',
 };

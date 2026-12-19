@@ -1,25 +1,23 @@
 import { useLocation } from 'react-router'
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useState } from 'react'
 import '../HeartTransition.css'
 
 const HeartTransition = ({ children }) => {
   const location = useLocation()
-  const previousLocation = useRef(location.key)
+  const [previousKey, setPreviousKey] = useState(location.key)
   const [showTransition, setShowTransition] = useState(false)
 
-  useEffect(() => {
-    // Skip the initial page load
-    if (previousLocation.current === location.key) return
-
-    previousLocation.current = location.key
+  // A new route key means navigation happened (not the initial load).
+  if (location.key !== previousKey) {
+    setPreviousKey(location.key)
     setShowTransition(true)
+  }
 
-    const timer = setTimeout(() => {
-      setShowTransition(false)
-    }, 5000)
-
+  useEffect(() => {
+    if (!showTransition) return
+    const timer = setTimeout(() => setShowTransition(false), 5000)
     return () => clearTimeout(timer)
-  }, [location.key])
+  }, [showTransition])
 
   return (
     <>
