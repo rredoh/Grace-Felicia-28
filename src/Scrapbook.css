@@ -293,24 +293,24 @@ html {
     filter: drop-shadow(0 4px 6px rgba(62, 47, 88, 0.16));
 }
 
-.hero-sticker--rose {
+.hero-sticker--dog-sleep {
     right: 4%;
-    top: 8%;
-    width: 82px;
+    top: 6%;
+    width: 96px;
     transform: rotate(8deg);
 }
 
-.hero-sticker--cat {
+.hero-sticker--dog {
     left: 0;
     bottom: 6%;
     width: 96px;
     transform: rotate(-7deg);
 }
 
-.hero-sticker--butterfly {
+.hero-sticker--dog-stand {
     right: 2%;
-    bottom: 14%;
-    width: 64px;
+    bottom: 12%;
+    width: 86px;
     transform: rotate(6deg);
 }
 
@@ -1241,16 +1241,16 @@ html {
         height: 32px;
     }
 
-    .hero-sticker--cat {
+    .hero-sticker--dog {
         width: 78px;
     }
 
-    .hero-sticker--rose {
-        width: 66px;
+    .hero-sticker--dog-sleep {
+        width: 68px;
     }
 
-    .hero-sticker--butterfly {
-        width: 52px;
+    .hero-sticker--dog-stand {
+        width: 60px;
     }
 
     .hero-scribble {

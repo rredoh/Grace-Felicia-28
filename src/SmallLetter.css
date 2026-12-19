@@ -69,14 +69,14 @@
 }
 
 .small-rajib-paper::after {
-    /* A tiny pressed-flower sticker tucked into the corner of the page. */
+    /* A tiny puppy sticker tucked into the corner of the page. */
     content: '';
     position: absolute;
     right: 6px;
     bottom: 4px;
     width: 44px;
     height: 44px;
-    background: url('/stickers/sticker-3.webp') center / contain no-repeat;
+    background: url('/stickers/dog-sleeping.png') center / contain no-repeat;
     opacity: 0.7;
     transform: rotate(-12deg);
     pointer-events: none;

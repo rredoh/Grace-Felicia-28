@@ -629,14 +629,14 @@
     animation-duration: 9s;
 }
 
-.sticker--cat-glasses {
+.sticker--dog-sitting {
     width: 118px;
     top: 12%;
     left: 6%;
     --rot: -12deg;
 }
 
-.sticker--cat-hug {
+.sticker--dog-hug {
     width: 122px;
     top: 18%;
     right: 7%;
@@ -644,16 +644,16 @@
     animation-delay: -1.2s;
 }
 
-.sticker--flower {
-    width: 92px;
+.sticker--cinnamoroll {
+    width: 128px;
     bottom: 14%;
     left: 9%;
     --rot: -8deg;
     animation-delay: -0.6s;
 }
 
-.sticker--heart {
-    width: 128px;
+.sticker--pompompurin {
+    width: 104px;
     bottom: 11%;
     right: 9%;
     --rot: 14deg;
@@ -695,26 +695,26 @@
         display: none;
     }
 
-    .sticker--cat-glasses {
+    .sticker--dog-sitting {
         width: 80px;
         top: 12%;
         left: 3%;
     }
 
-    .sticker--cat-hug {
+    .sticker--dog-hug {
         width: 84px;
         top: 16%;
         right: 3%;
     }
 
-    .sticker--flower {
-        width: 62px;
+    .sticker--cinnamoroll {
+        width: 84px;
         bottom: 20%;
         left: 5%;
     }
 
-    .sticker--heart {
-        width: 84px;
+    .sticker--pompompurin {
+        width: 70px;
         bottom: 16%;
         right: 5%;
     }

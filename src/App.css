@@ -771,18 +771,6 @@ body {
     font-size: 1.3rem;
 }
 
-.content__letter .right #mewmew {
-    position: absolute;
-    bottom: 0;
-    right: 0;
-    opacity: 0;
-}
-
-#mewmew.animationOp {
-    animation: opacityHeart 1s 1s forwards;
-}
-
-
 #copy {
     position: fixed;
     bottom: 12px;

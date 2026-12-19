@@ -91,11 +91,11 @@ const OpeningAnimation = ({ animateOut }) => {
       {/* --- Scrapbook stickers scattered around the cake --- */}
       <div className="opening-stickers" aria-hidden="true">
         <img className="opening-sticker sticker--paper" src="/stickers/paper-light.webp" alt="" />
-        <img className="opening-sticker sticker--cat-glasses" src="/stickers/cat-glasses.webp" alt="" />
-        <img className="opening-sticker sticker--cat-hug" src="/stickers/cat-hugging.webp" alt="" />
-        <img className="opening-sticker sticker--flower" src="/stickers/sticker-3.webp" alt="" />
-        <img className="opening-sticker sticker--heart" src="/stickers/love-paper-sheet.webp" alt="" />
-        <img className="opening-sticker sticker--spark" src="/stickers/sticker-6.webp" alt="" />
+        <img className="opening-sticker sticker--dog-sitting" src="/stickers/dog-sitting.png" alt="" />
+        <img className="opening-sticker sticker--dog-hug" src="/stickers/dog-hug-girl.png" alt="" />
+        <img className="opening-sticker sticker--cinnamoroll" src="/stickers/cinnamoroll.png" alt="" />
+        <img className="opening-sticker sticker--pompompurin" src="/stickers/pompompurin.png" alt="" />
+        <img className="opening-sticker sticker--spark" src="/stickers/dog-standing.png" alt="" />
         <img className="opening-sticker sticker--tape-one" src="/stickers/tape-1.webp" alt="" />
         <img className="opening-sticker sticker--tape-two" src="/stickers/tape-5.webp" alt="" />
       </div>

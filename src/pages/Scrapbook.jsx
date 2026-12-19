@@ -18,20 +18,26 @@ const TAPE = [
 ]
 
 const MEMORY_STICKERS = [
-  '/stickers/sticker-4.webp',
-  '/stickers/sticker-2.webp',
-  '/stickers/sticker-1.webp',
-  '/stickers/sticker-5.webp',
-  '/stickers/sticker-6.webp',
-  '/stickers/sticker-3.webp',
+  '/stickers/cinnamoroll.png',
+  '/stickers/pompompurin.png',
+  '/stickers/dog-sleeping.png',
+  '/stickers/dog-lying.png',
+  '/stickers/dog-rolling.png',
+  '/stickers/dog-sitting.png',
+  '/stickers/dog-ball.png',
+  '/stickers/dog-hug-girl.png',
 ]
 
 const TIMELINE_STICKERS = [
-  '/stickers/sticker-6.webp',
-  '/stickers/sticker-5.webp',
-  '/stickers/sticker-2.webp',
-  '/stickers/sticker-4.webp',
-  '/stickers/sticker-1.webp',
+  '/stickers/dog-lying.png',
+  '/stickers/dog-rolling.png',
+  '/stickers/dog-hug-man.png',
+  '/stickers/dog-standing.png',
+  '/stickers/dog-sleeping.png',
+  '/stickers/dog-sitting.png',
+  '/stickers/dog-hug-girl.png',
+  '/stickers/dog-ball.png',
+  '/stickers/dog-lying.png',
 ]
 
 const MEMORY_ROTATIONS = [-3, 2.4, -1.6, 3, -2.2, 1.8]
@@ -124,9 +130,9 @@ const Scrapbook = () => {
             <img src={person.photo} alt="" />
           </div>
           <img className="hero-tape" src={TAPE[0]} alt="" />
-          <img className="hero-sticker hero-sticker--rose" src="/stickers/sticker-1.webp" alt="" />
-          <img className="hero-sticker hero-sticker--cat" src="/stickers/cat-glasses.webp" alt="" />
-          <img className="hero-sticker hero-sticker--butterfly" src="/stickers/sticker-5.webp" alt="" />
+          <img className="hero-sticker hero-sticker--dog-sleep" src="/stickers/dog-sleeping.png" alt="" />
+          <img className="hero-sticker hero-sticker--dog" src="/stickers/dog-ball.png" alt="" />
+          <img className="hero-sticker hero-sticker--dog-stand" src="/stickers/dog-standing.png" alt="" />
           <span className="hero-scribble">for you, always</span>
         </div>
       </header>
