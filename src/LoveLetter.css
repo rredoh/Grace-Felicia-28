@@ -3,16 +3,16 @@
 :root {
     --envelope-x: 300px;
     --envelope-y: 200px;
-    --envelope-bg: Moccasin;
-    --envelope-shadow: Peru;
+    --envelope-bg: #d9e8ff;
+    --envelope-shadow: #96b4dd;
     --letter-x: 250px;
     --letter-y: calc(250px - 1rem - 10px);
-    --letter-bg: AntiqueWhite;
-    --letter-shadow: BurlyWood;
-    --letter-text: #180d07;
+    --letter-bg: #f2f6ff;
+    --letter-shadow: #b8c9e4;
+    --letter-text: #0d0817;
     --letter-font: "Sriracha", cursive;
-    --letter-button-text: darkred;
-    --heart-bg: #8b0000;
+    --letter-button-text: #6b3ba7;
+    --heart-bg: #6b3ba7;
     --heart-text: white;
 }
 
@@ -49,6 +49,10 @@ body:has(main.munna) {
     font-size: 1em;
     font-family: Arial;
     text-shadow: 0 0 1px #000;
+}
+
+.snowflake img {
+    filter: hue-rotate(220deg) saturate(0.72);
 }
 
 @-webkit-keyframes snowflakes-fall {
@@ -192,6 +196,14 @@ body:has(main.munna) {
     user-select: none;
     -webkit-user-select: none;
     overflow: hidden;
+}
+
+/* Keep opened notes above the envelope folds so no text is covered. */
+.letters {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    pointer-events: none;
 }
 
 /* Notes stay out of sight until the envelope is actually opened. */
@@ -384,7 +396,7 @@ body:has(main.munna) {
     box-sizing: border-box;
     font-family: var(--letter-font);
     font-size: 1rem;
-    line-height: 1.1;
+    line-height: 1.35;
     background-color: var(--letter-bg);
     color: var(--letter-text);
     width: var(--letter-x);
@@ -407,6 +419,13 @@ body:has(main.munna) {
 
 .letter:active {
     cursor: grabbing;
+}
+
+.letter p {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    overflow-wrap: break-word;
 }
 
 .letter.center {

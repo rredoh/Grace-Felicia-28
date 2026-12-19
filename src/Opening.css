@@ -269,7 +269,7 @@
 }
 
 /* body {
-  background: #ee9ca7;
+  background: #a4c8e6;
 } */
 
 #cake {
@@ -300,7 +300,7 @@
 
 .velas:after,
 .velas:before {
-    background: rgba(255, 0, 0, 0.4);
+    background: rgba(38, 136, 217, 0.4);
     content: "";
     position: absolute;
     width: 100%;
@@ -359,13 +359,13 @@
     0%,
     100% {
         background: rgba(254, 248, 97, 0.5);
-        box-shadow: 0 0 40px 10px rgba(248, 233, 209, 0.2);
+        box-shadow: 0 0 40px 10px rgba(218, 223, 239, 0.2);
         transform: translateY(0) scale(1);
     }
 
     50% {
-        background: rgba(255, 50, 0, 0.1);
-        box-shadow: 0 0 40px 20px rgba(248, 233, 209, 0.2);
+        background: rgba(38, 136, 217, 0.1);
+        box-shadow: 0 0 40px 20px rgba(218, 223, 239, 0.2);
         transform: translateY(-20px) scale(0);
     }
 }
@@ -377,7 +377,7 @@
 }
 
 .cakeText {
-    color: #8b6a60;
+    color: #5c788f;
     font-family: 'Lato', sans-serif;
     font-weight: 300;
     font-style: italic;
@@ -417,10 +417,10 @@
     font-size: 45px;
     /* Large and prominent */
     line-height: 1;
-    color: #8B0000;
+    color: #6b3ba7;
     /* Deeper Hello Kitty pink */
     font-weight: 700;
-    text-shadow: 0 0 10px rgba(255, 105, 180, 0.5);
+    text-shadow: 0 0 10px rgba(126, 185, 234, 0.5);
     /* Soft pink glow */
 }
 
@@ -429,7 +429,7 @@
     font-family: 'Inter', sans-serif;
     font-size: 2.5em;
     font-weight: 700;
-    color: #8b0000;
+    color: #6b3ba7;
     /* Hello Kitty Pink */
     text-transform: uppercase;
     letter-spacing: 5px;
@@ -447,6 +447,7 @@
     width: 80px;
     height: 50px;
     background-image: url('/src/assets/ribbonImg.png');
+    filter: hue-rotate(220deg) saturate(0.72);
     background-size: cover;
     background-repeat: no-repeat;
     z-index: 10;
@@ -520,13 +521,13 @@
     /* Much larger for impact */
     font-weight: 500;
     margin-top: 0px;
-    color: #961212;
+    color: #703dae;
     text-transform: capitalize;
     letter-spacing: 0px;
     opacity: 0;
     transform: translateX(-50px) scale(0.9);
     animation: ribbonFadeIn 1s cubic-bezier(0.65, 0.05, 0.36, 1) 7.4s forwards;
-    text-shadow: 0 0 10px rgba(255, 105, 180, 0.5);
+    text-shadow: 0 0 10px rgba(126, 185, 234, 0.5);
     /* Soft glow */
 }
 
@@ -564,7 +565,7 @@
     /* --- Cake Text Title (Happy 18th Birthday!) --- */
     .cakeText .cakeText-title {
         font-size: 36px;
-        color: #8b0000;
+        color: #6b3ba7;
         width: 300px;
     }
 
@@ -604,7 +605,7 @@
     display: block;
     object-fit: contain;
     --rot: 0deg;
-    filter: drop-shadow(0 6px 6px rgba(84, 20, 32, 0.25));
+    filter: drop-shadow(0 6px 6px rgba(97, 53, 151, 0.25));
     animation: stickerBob 4s ease-in-out infinite alternate;
     transform: rotate(var(--rot));
 }
@@ -685,7 +686,7 @@
 
 @media screen and (max-width: 658px) {
     .opening-sticker {
-        filter: drop-shadow(0 4px 4px rgba(84, 20, 32, 0.2));
+        filter: drop-shadow(0 4px 4px rgba(97, 53, 151, 0.2));
     }
 
     .sticker--paper,

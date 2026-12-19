@@ -7,7 +7,7 @@
     display: grid;
     place-items: center;
     overflow: hidden;
-    background: #8b0000;
+    background: #6b3ba7;
     opacity: 1;
     visibility: visible;
     pointer-events: auto;
@@ -63,7 +63,7 @@
     z-index: 2;
     width: 20px;
     height: 20px;
-    background-color: #f36363;
+    background-color: #71b1e5;
     transform: rotate(-45deg);
     animation: heart-pulse 2s infinite ease-in-out;
     pointer-events: none;
@@ -99,7 +99,7 @@
     right: 50px;
     width: 15px;
     height: 15px;
-    background-color: #db3434;
+    background-color: #458eca;
     animation-duration: 2.5s;
     animation-direction: reverse;
 }
@@ -121,14 +121,14 @@
 }
 
 .heart-loader__square {
-    stroke: #FAEBD7;
+    stroke: #dfe4f2;
     stroke-dasharray: 240, 240;
     stroke-dashoffset: 240;
     animation: square-anim 4.6s 0.05s forwards;
 }
 
 .heart-loader__circle {
-    stroke: #FAEBD7;
+    stroke: #dfe4f2;
     stroke-dasharray: 188.522, 188.522;
     stroke-dashoffset: 188.522;
     transform-origin: 60px 30px;
@@ -143,7 +143,7 @@
 }
 
 .heart-loader__heartPath {
-    stroke: #af0202;
+    stroke: #703dae;
     fill: transparent;
     stroke-dasharray: 308.522, 308.522;
     stroke-dashoffset: 308.522;
@@ -255,7 +255,7 @@
     87%,
     100% {
         stroke-dashoffset: 0;
-        fill: #af0202;
+        fill: #703dae;
     }
 }
 

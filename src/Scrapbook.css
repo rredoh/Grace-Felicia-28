@@ -8,26 +8,26 @@ html {
 }
 
 .scrapbook {
-    --ink: #3b2b2b;
-    --ink-soft: #6b5549;
-    --paper: #fffaf0;
-    --paper-deep: #fdf2df;
-    --cream: #fdf6e8;
-    --rose: #e98a94;
-    --rose-deep: #b45a67;
-    --wine: #8b0000;
-    --gold: #d9b36c;
-    --line: rgba(120, 90, 70, 0.2);
+    --ink: #312c3a;
+    --ink-soft: #564b69;
+    --paper: #f4f6fb;
+    --paper-deep: #e6eaf6;
+    --cream: #f1f4ff;
+    --rose: #93bddf;
+    --rose-deep: #638bab;
+    --wine: #6b3ba7;
+    --gold: #a075d1;
+    --line: rgba(89, 73, 118, 0.2);
 
     position: relative;
     min-height: 100vh;
     overflow-x: hidden;
     color: var(--ink);
-    background-color: #fdf5e6;
+    background-color: #ebeef8;
     background-image:
-        radial-gradient(circle at 8% 4%, rgba(233, 138, 148, 0.22), transparent 26rem),
-        radial-gradient(circle at 92% 18%, rgba(217, 179, 108, 0.2), transparent 24rem),
-        radial-gradient(circle at 50% 92%, rgba(180, 90, 103, 0.14), transparent 30rem),
+        radial-gradient(circle at 8% 4%, rgba(147, 189, 223, 0.22), transparent 26rem),
+        radial-gradient(circle at 92% 18%, rgba(160, 117, 209, 0.2), transparent 24rem),
+        radial-gradient(circle at 50% 92%, rgba(99, 139, 171, 0.14), transparent 30rem),
         linear-gradient(0deg, rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0.1));
     font-family: "Inter", system-ui, -apple-system, sans-serif;
     -webkit-font-smoothing: antialiased;
@@ -86,8 +86,8 @@ html {
     padding: 0.45rem 0.9rem 0.4rem;
     border: 1.5px solid var(--ink);
     border-radius: 999px;
-    background: rgba(255, 250, 240, 0.8);
-    box-shadow: 3px 3px 0 rgba(59, 43, 43, 0.8);
+    background: rgba(244, 246, 251, 0.8);
+    box-shadow: 3px 3px 0 rgba(49, 44, 58, 0.8);
     font-family: "Sriracha", cursive;
     font-size: 0.9rem;
     text-decoration: none;
@@ -97,7 +97,7 @@ html {
 .scrapbook-back:hover,
 .scrapbook-back:focus-visible {
     transform: translate(-1px, -2px);
-    box-shadow: 4px 5px 0 rgba(59, 43, 43, 0.8);
+    box-shadow: 4px 5px 0 rgba(49, 44, 58, 0.8);
 }
 
 .scrapbook-back:focus-visible {
@@ -162,7 +162,7 @@ html {
     font-weight: 700;
     line-height: 0.82;
     color: var(--wine);
-    text-shadow: 2px 3px 0 rgba(217, 179, 108, 0.45);
+    text-shadow: 2px 3px 0 rgba(160, 117, 209, 0.45);
 }
 
 .scrapbook-title__underline {
@@ -203,10 +203,10 @@ html {
     display: inline-flex;
     align-items: center;
     padding: 0.42rem 0.85rem 0.38rem;
-    border: 1px solid rgba(59, 43, 43, 0.4);
+    border: 1px solid rgba(49, 44, 58, 0.4);
     border-radius: 3px;
-    background: rgba(255, 250, 240, 0.86);
-    box-shadow: 2px 2px 0 rgba(59, 43, 43, 0.12);
+    background: rgba(244, 246, 251, 0.86);
+    box-shadow: 2px 2px 0 rgba(49, 44, 58, 0.12);
     font-family: "Sriracha", cursive;
     font-size: 0.8rem;
     text-decoration: none;
@@ -222,7 +222,7 @@ html {
 .scrapbook-nav__link:focus-visible {
     transform: rotate(0) translateY(-2px);
     background: #fff;
-    box-shadow: 2px 4px 0 rgba(59, 43, 43, 0.18);
+    box-shadow: 2px 4px 0 rgba(49, 44, 58, 0.18);
 }
 
 .scrapbook-nav__link:focus-visible {
@@ -245,8 +245,8 @@ html {
 }
 
 .hero-heart path {
-    fill: rgba(233, 138, 148, 0.14);
-    stroke: rgba(139, 0, 0, 0.38);
+    fill: rgba(147, 189, 223, 0.14);
+    stroke: rgba(107, 59, 167, 0.38);
     stroke-width: 2;
     stroke-linecap: round;
     stroke-dasharray: 1;
@@ -260,10 +260,10 @@ html {
     left: 50%;
     width: min(250px, 72%);
     padding: 11px 11px 48px;
-    background: #fffdf7;
-    border: 1px solid #e7dac0;
+    background: #f9faff;
+    border: 1px solid #d2c3e4;
     box-shadow:
-        0 12px 24px rgba(90, 55, 45, 0.18),
+        0 12px 24px rgba(62, 47, 88, 0.18),
         0 2px 0 rgba(255, 255, 255, 0.8) inset;
     transform: translate(-50%, -50%) rotate(-4deg);
 }
@@ -273,8 +273,8 @@ html {
     width: 100%;
     height: 250px;
     object-fit: cover;
-    background: #f4eadb;
-    border: 1px solid #e7dac0;
+    background: #e1e4ee;
+    border: 1px solid #d2c3e4;
 }
 
 .hero-tape {
@@ -285,12 +285,12 @@ html {
     height: 38px;
     object-fit: cover;
     transform: translateX(-50%) rotate(-7deg);
-    filter: drop-shadow(0 2px 2px rgba(90, 55, 45, 0.15));
+    filter: drop-shadow(0 2px 2px rgba(62, 47, 88, 0.15));
 }
 
 .hero-sticker {
     position: absolute;
-    filter: drop-shadow(0 4px 6px rgba(90, 55, 45, 0.16));
+    filter: drop-shadow(0 4px 6px rgba(62, 47, 88, 0.16));
 }
 
 .hero-sticker--rose {
@@ -394,10 +394,10 @@ html {
     width: 100%;
     margin: 0;
     padding: 12px 12px 0;
-    background: #fffdf7;
-    border: 1px solid #e6d8be;
+    background: #f9faff;
+    border: 1px solid #d1c1e3;
     box-shadow:
-        0 10px 18px rgba(90, 55, 45, 0.12),
+        0 10px 18px rgba(62, 47, 88, 0.12),
         0 1px 0 rgba(255, 255, 255, 0.9) inset;
     transform: rotate(var(--rotate));
     transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.3, 1), box-shadow 0.45s ease;
@@ -407,7 +407,7 @@ html {
     z-index: 2;
     transform: rotate(0deg) translateY(-7px);
     box-shadow:
-        0 20px 30px rgba(90, 55, 45, 0.2),
+        0 20px 30px rgba(62, 47, 88, 0.2),
         0 1px 0 rgba(255, 255, 255, 0.9) inset;
 }
 
@@ -419,7 +419,7 @@ html {
     height: 30px;
     object-fit: cover;
     transform: translateX(-50%) rotate(-2.5deg);
-    filter: drop-shadow(0 2px 2px rgba(90, 55, 45, 0.14));
+    filter: drop-shadow(0 2px 2px rgba(62, 47, 88, 0.14));
     pointer-events: none;
 }
 
@@ -429,7 +429,7 @@ html {
     right: -20px;
     z-index: 2;
     width: 68px;
-    filter: drop-shadow(0 4px 5px rgba(90, 55, 45, 0.16));
+    filter: drop-shadow(0 4px 5px rgba(62, 47, 88, 0.16));
     transform: rotate(9deg);
     pointer-events: none;
 }
@@ -438,9 +438,9 @@ html {
     height: 228px;
     overflow: hidden;
     background:
-        linear-gradient(135deg, rgba(233, 138, 148, 0.12), rgba(217, 179, 108, 0.14)),
-        #f8f0e2;
-    border: 1px solid #e7dac0;
+        linear-gradient(135deg, rgba(147, 189, 223, 0.12), rgba(160, 117, 209, 0.14)),
+        #e7eaf3;
+    border: 1px solid #d2c3e4;
 }
 
 .memory-photo img {
@@ -549,7 +549,7 @@ html {
     border: 2px solid var(--gold);
     border-radius: 50%;
     background: var(--paper);
-    box-shadow: 0 0 0 6px #fdf5e6, 0 4px 8px rgba(90, 55, 45, 0.16);
+    box-shadow: 0 0 0 6px #ebeef8, 0 4px 8px rgba(62, 47, 88, 0.16);
     animation: timelineNodePulse 3.2s ease-in-out infinite;
 }
 
@@ -568,9 +568,9 @@ html {
     position: relative;
     padding: 1.15rem 1.35rem 1.2rem;
     background: var(--paper);
-    border: 1px solid #e6d8be;
+    border: 1px solid #d1c1e3;
     border-radius: 5px;
-    box-shadow: 0 8px 16px rgba(90, 55, 45, 0.1);
+    box-shadow: 0 8px 16px rgba(62, 47, 88, 0.1);
     transform: rotate(-0.6deg);
     transition: transform 0.35s ease, box-shadow 0.35s ease;
 }
@@ -581,7 +581,7 @@ html {
 
 .timeline-card:hover {
     transform: rotate(0) translateY(-3px);
-    box-shadow: 0 14px 24px rgba(90, 55, 45, 0.16);
+    box-shadow: 0 14px 24px rgba(62, 47, 88, 0.16);
 }
 
 .timeline-date {
@@ -589,7 +589,7 @@ html {
     margin-bottom: 0.45rem;
     padding: 0.14rem 0.5rem;
     border-radius: 999px;
-    background: rgba(233, 138, 148, 0.2);
+    background: rgba(147, 189, 223, 0.2);
     font-size: 0.62rem;
     font-weight: 700;
     letter-spacing: 0.14em;
@@ -617,7 +617,7 @@ html {
     border: 4px solid #fff;
     border-radius: 3px;
     overflow: hidden;
-    box-shadow: 0 4px 10px rgba(90, 55, 45, 0.18);
+    box-shadow: 0 4px 10px rgba(62, 47, 88, 0.18);
 }
 
 .timeline-photo img {
@@ -634,7 +634,7 @@ html {
     bottom: -16px;
     left: 0;
     width: 54px;
-    filter: drop-shadow(0 3px 4px rgba(90, 55, 45, 0.16));
+    filter: drop-shadow(0 3px 4px rgba(62, 47, 88, 0.16));
     transform: rotate(-8deg);
     pointer-events: none;
 }
@@ -648,19 +648,19 @@ html {
 .timeline-item.is-highlight .timeline-card {
     background:
         radial-gradient(circle at 88% 12%, rgba(255, 255, 255, 0.18), transparent 42%),
-        linear-gradient(145deg, #9b1f2d, var(--wine));
-    border-color: #6e0710;
-    color: #fff5e8;
-    box-shadow: 0 14px 26px rgba(110, 7, 16, 0.3);
+        linear-gradient(145deg, #703dae, var(--wine));
+    border-color: #613597;
+    color: #eef1f9;
+    box-shadow: 0 14px 26px rgba(97, 53, 151, 0.3);
 }
 
 .timeline-item.is-highlight .timeline-date {
-    background: rgba(255, 245, 232, 0.2);
-    color: #ffe3c8;
+    background: rgba(238, 241, 249, 0.2);
+    color: #e1d4f3;
 }
 
 .timeline-item.is-highlight .timeline-card p {
-    color: rgba(255, 245, 232, 0.86);
+    color: rgba(238, 241, 249, 0.86);
 }
 
 .timeline-item.is-highlight .timeline-node {
@@ -727,14 +727,14 @@ html {
     gap: 0.55rem;
     padding: 1.4rem 1.3rem;
     border-radius: 7px;
-    border: 1px solid #e6d8be;
+    border: 1px solid #d1c1e3;
     backface-visibility: hidden;
     -webkit-backface-visibility: hidden;
-    box-shadow: 0 8px 16px rgba(90, 55, 45, 0.1);
+    box-shadow: 0 8px 16px rgba(62, 47, 88, 0.1);
 }
 
 .reason-card__front {
-    background: #fffdf7;
+    background: #f9faff;
     transform: rotate(-0.8deg);
 }
 
@@ -748,18 +748,18 @@ html {
     transform: translateX(-50%) rotate(-3deg);
     background:
         linear-gradient(180deg, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.15)),
-        repeating-linear-gradient(90deg, #f4d6c9 0 6px, #efccbd 6px 12px);
-    border-left: 1px dashed rgba(120, 80, 70, 0.3);
-    border-right: 1px dashed rgba(120, 80, 70, 0.3);
+        repeating-linear-gradient(90deg, #dccfee 0 6px, #d3c5e8 6px 12px);
+    border-left: 1px dashed rgba(89, 73, 118, 0.3);
+    border-right: 1px dashed rgba(89, 73, 118, 0.3);
 }
 
 .reason-card__back {
     transform: rotateY(180deg);
     background:
         radial-gradient(circle at 15% 15%, rgba(255, 255, 255, 0.16), transparent 45%),
-        linear-gradient(150deg, #9b1f2d, var(--wine));
-    border-color: #6e0710;
-    color: #fff5e8;
+        linear-gradient(150deg, #703dae, var(--wine));
+    border-color: #613597;
+    color: #eef1f9;
 }
 
 .reason-card__icon {
@@ -768,7 +768,7 @@ html {
     width: 54px;
     height: 54px;
     border-radius: 50%;
-    background: rgba(233, 138, 148, 0.18);
+    background: rgba(147, 189, 223, 0.18);
     color: var(--wine);
 }
 
@@ -793,7 +793,7 @@ html {
 }
 
 .reason-card__back .reason-card__hint {
-    color: #ffe3c8;
+    color: #e1d4f3;
 }
 
 .reason-card__quote {
@@ -803,7 +803,7 @@ html {
     font-family: "Dancing Script", cursive;
     font-size: 3.4rem;
     line-height: 1;
-    color: rgba(255, 245, 232, 0.28);
+    color: rgba(238, 241, 249, 0.28);
 }
 
 .reason-card__text {
@@ -861,9 +861,9 @@ html {
     gap: 1rem;
     padding: clamp(1.8rem, 4vw, 2.6rem) clamp(1.4rem, 4vw, 2.2rem);
     background: var(--paper);
-    border: 1px solid #e6d8be;
+    border: 1px solid #d1c1e3;
     border-radius: 5px;
-    box-shadow: 0 14px 26px rgba(90, 55, 45, 0.14);
+    box-shadow: 0 14px 26px rgba(62, 47, 88, 0.14);
     transform: rotate(0.6deg);
 }
 
@@ -881,7 +881,7 @@ html {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    filter: drop-shadow(0 2px 2px rgba(90, 55, 45, 0.14));
+    filter: drop-shadow(0 2px 2px rgba(62, 47, 88, 0.14));
 }
 
 .wish-slip {
@@ -894,7 +894,7 @@ html {
     font-size: clamp(1.35rem, 3vw, 1.7rem);
     line-height: 1.38;
     text-align: center;
-    color: #5a342f;
+    color: #3f3158;
     animation: wishSlipPop 0.55s cubic-bezier(0.2, 0.9, 0.3, 1.2);
 }
 
@@ -918,24 +918,24 @@ html {
     padding: 0.78rem 1.55rem 0.72rem;
     border: 0;
     border-radius: 999px;
-    background: linear-gradient(145deg, #a3141f, var(--wine));
-    color: #fff5e8;
+    background: linear-gradient(145deg, #703dae, var(--wine));
+    color: #eef1f9;
     font-family: "Sriracha", cursive;
     font-size: 1rem;
     letter-spacing: 0.02em;
     cursor: pointer;
-    box-shadow: 4px 4px 0 rgba(59, 43, 43, 0.85);
+    box-shadow: 4px 4px 0 rgba(49, 44, 58, 0.85);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .wish-button:hover {
     transform: translate(-1px, -2px);
-    box-shadow: 5px 6px 0 rgba(59, 43, 43, 0.85);
+    box-shadow: 5px 6px 0 rgba(49, 44, 58, 0.85);
 }
 
 .wish-button:active {
     transform: translate(2px, 2px);
-    box-shadow: 2px 2px 0 rgba(59, 43, 43, 0.85);
+    box-shadow: 2px 2px 0 rgba(49, 44, 58, 0.85);
 }
 
 .wish-button:focus-visible {
@@ -1083,11 +1083,11 @@ html {
 
     0%,
     100% {
-        box-shadow: 0 0 0 6px #fdf5e6, 0 4px 8px rgba(90, 55, 45, 0.16);
+        box-shadow: 0 0 0 6px #ebeef8, 0 4px 8px rgba(62, 47, 88, 0.16);
     }
 
     50% {
-        box-shadow: 0 0 0 10px rgba(217, 179, 108, 0.22), 0 4px 8px rgba(90, 55, 45, 0.16);
+        box-shadow: 0 0 0 10px rgba(160, 117, 209, 0.22), 0 4px 8px rgba(62, 47, 88, 0.16);
     }
 }
 

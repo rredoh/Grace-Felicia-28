@@ -59,7 +59,7 @@ const LoveLetter = () => {
   }
 
   return (
-    <main className="munna bg-[#8b0000] h-screen w-full overflow-hidden">
+    <main className="munna bg-[#6b3ba7] h-screen w-full overflow-hidden">
       <section className="munna cssletter z-10">
         <div className={`envelope ${openEnvelope ? 'active' : ''}`}>
           <button
@@ -114,7 +114,7 @@ const LoveLetter = () => {
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" className="munna heartBeating md:w-[150px] w-[110px] h-[200px]">
           <path
             d="M471.7 73.6c-54.5-46.4-136-38.3-186.4 15.8L256 120.6l-29.3-31.2C176.3 35.3 94.8 27.2 40.3 73.6-18 125.4-13.3 221 43 273.7l187.3 177.6a24 24 0 0032.4 0L469 273.7c56.3-52.8 61-148.3 2.7-200.1z"
-            fill="#b10505"
+            fill="#703dae"
           />
         </svg>
       </div>
@@ -122,7 +122,7 @@ const LoveLetter = () => {
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" className="munna heartBeating md:w-[150px] w-[110px] h-[200px]">
           <path
             d="M471.7 73.6c-54.5-46.4-136-38.3-186.4 15.8L256 120.6l-29.3-31.2C176.3 35.3 94.8 27.2 40.3 73.6-18 125.4-13.3 221 43 273.7l187.3 177.6a24 24 0 0032.4 0L469 273.7c56.3-52.8 61-148.3 2.7-200.1z"
-            fill="#b10505"
+            fill="#703dae"
           />
         </svg>
       </div>

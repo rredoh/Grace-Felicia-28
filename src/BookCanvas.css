@@ -1,7 +1,7 @@
 .boxMail {
     position: fixed;
     inset: 0;
-    background: linear-gradient(145deg, #1d0c10 0%, #0c0507 55%, #160609 100%);
+    background: linear-gradient(145deg, #120d1c 0%, #08050c 55%, #613597 100%);
     width: 100%;
     height: 100%;
     overflow: hidden;
@@ -48,7 +48,7 @@
 
 .boxMail .boxMail-container:hover {
     transform: rotate(-5deg);
-    filter: drop-shadow(0 0 10px #FF7882);
+    filter: drop-shadow(0 0 10px #8bc0ec);
 }
 
 /* Flip around the page's left edge without shifting it out of the notebook.
@@ -72,7 +72,7 @@
     width: 50%;
     height: 100%;
     transform: none;
-    border: 1px solid rgba(40, 12, 14, 0.5);
+    border: 1px solid rgba(23, 13, 39, 0.5);
 }
 
 /* --- Card 1 Container Styles --- */
@@ -84,7 +84,7 @@
     width: 50%;
     height: 100%;
     /* Softened gradient: Light Pink to Alice Blue */
-    background: linear-gradient(135deg, #f9bac8 0%, #ef9bb0 55%, #e98aa4 100%);
+    background: linear-gradient(135deg, #c0dcf3 0%, #a3c8e7 55%, #93bddf 100%);
     color: #333;
     /* Darker text for contrast on light background */
     display: flex;
@@ -115,11 +115,11 @@
     background-color: white;
     border-radius: 50%;
     overflow: hidden;
-    border: 5px solid #FFC0CB;
+    border: 5px solid #c9e2f6;
     /* Hello Kitty Pink border */
     cursor: pointer;
     margin-bottom: 20px;
-    box-shadow: 0 0 15px rgba(255, 192, 203, 0.8);
+    box-shadow: 0 0 15px rgba(201, 226, 246, 0.8);
     /* Pink outer glow */
     animation: floatImage 4s ease-in-out infinite;
     z-index: 3;
@@ -166,8 +166,8 @@
     letter-spacing: 4px;
     margin: 0;
     /* Hello Kitty style text glow: Hot Pink with White highlight */
-    color: #FF69B4;
-    text-shadow: 0 0 8px rgba(255, 105, 180, 0.8),
+    color: #7eb9ea;
+    text-shadow: 0 0 8px rgba(126, 185, 234, 0.8),
         0 0 15px rgba(255, 255, 255, 0.7);
     animation: pulseGlowHelloKitty 3s infinite alternate;
     /* Using NEW keyframe name */
@@ -236,7 +236,7 @@
 }
 
 .boxMail .boxMail-container .card1 .deco-shape.bottom-left-ring circle:last-child {
-    fill: rgba(255, 192, 203, 0.3);
+    fill: rgba(201, 226, 246, 0.3);
     /* Light pink inner circle */
 }
 
@@ -265,11 +265,11 @@
 /* 2. Text Glow Pulse (NEW HELLO KITTY GLOW) */
 @keyframes pulseGlowHelloKitty {
     0% {
-        text-shadow: 0 0 5px #FF69B4, 0 0 10px #FF69B4, 0 0 15px #FFC0CB;
+        text-shadow: 0 0 5px #7eb9ea, 0 0 10px #7eb9ea, 0 0 15px #c9e2f6;
     }
 
     100% {
-        text-shadow: 0 0 10px #FF69B4, 0 0 20px #FF69B4, 0 0 30px #FFC0CB;
+        text-shadow: 0 0 10px #7eb9ea, 0 0 20px #7eb9ea, 0 0 30px #c9e2f6;
     }
 }
 
@@ -346,20 +346,20 @@
     align-items: center;
     overflow: hidden;
 
-    color: #713b4c;
+    color: #503e6e;
 
     /* Hardcover pink texture */
     background:
         radial-gradient(ellipse at 20% 20%, rgba(255,255,255,.5), transparent 45%),
         radial-gradient(ellipse at 80% 85%, rgba(255,255,255,.25), transparent 45%),
-        linear-gradient(145deg, #ffd5df 0%, #f6b8c9 48%, #e99caf 100%);
+        linear-gradient(145deg, #deebf6 0%, #bed9f0 48%, #a4c6e1 100%);
 
-    border: 1px solid #d9859d;
-    border-right: 4px solid #d47d96;
+    border: 1px solid #8db2d1;
+    border-right: 4px solid #86accb;
 
     box-shadow:
         inset 5px 0 12px rgba(255,255,255,.45),
-        inset -5px 0 12px rgba(133,48,76,.12),
+        inset -5px 0 12px rgba(80, 52, 129, 0.12),
         5px 0 15px rgba(0,0,0,.16);
 
     /* Keep the cover painted after it flips past 90deg; hiding the back
@@ -373,7 +373,7 @@
     position: absolute;
     inset: 0;
     z-index: 6;
-    background: linear-gradient(135deg, #f3adc0 0%, #ffe0e9 100%);
+    background: linear-gradient(135deg, #b4d3ec 0%, #e7f0f8 100%);
     opacity: 0;
     pointer-events: none;
     transition: opacity 0.35s ease 0.2s;
@@ -415,7 +415,7 @@
     inset: 15px;
     border: 1px solid rgba(255,255,255,.65);
     border-radius: 4px;
-    box-shadow: inset 0 0 0 1px rgba(195,100,128,.12);
+    box-shadow: inset 0 0 0 1px rgba(109, 151, 185, 0.12);
     pointer-events: none;
     z-index: 1;
 }
@@ -431,14 +431,14 @@
 
     background: linear-gradient(
         90deg,
-        #bd6c86,
-        #e9a0b4 35%,
-        #f7c4d1 75%,
-        #d98aa1
+        #7498b5,
+        #a7c7e2 35%,
+        #c9e0f2 75%,
+        #92b5d1
     );
 
-    border-right: 1px solid rgba(137,55,81,.3);
-    box-shadow: 3px 0 7px rgba(112,42,64,.15);
+    border-right: 1px solid rgba(86, 59, 133, 0.3);
+    box-shadow: 3px 0 7px rgba(69, 45, 109, 0.15);
 
     display: flex;
     flex-direction: column;
@@ -450,8 +450,8 @@
     width: 9px;
     height: 9px;
     border-radius: 50%;
-    background: #fce3e9;
-    border: 1px solid #b86c84;
+    background: #e7f0f8;
+    border: 1px solid #7495b0;
     box-shadow:
         inset 1px 1px 2px rgba(0,0,0,.2),
         0 1px 2px rgba(255,255,255,.6);
@@ -477,7 +477,7 @@
     font-size: 9px;
     font-weight: 700;
     letter-spacing: 3px;
-    color: #a65d75;
+    color: #3b5f7f;
     margin-bottom: 15px;
 }
 
@@ -486,7 +486,7 @@
     font-size: 20px;
     font-weight: 600;
     letter-spacing: 2px;
-    color: #754154;
+    color: #43335f;
     margin-bottom: 10px;
 }
 
@@ -495,7 +495,7 @@
     width: 65%;
     height: 2px;
     margin: 7px auto 0;
-    background: #c77791;
+    background: #7fa2bf;
     border-radius: 10px;
 }
 
@@ -510,7 +510,7 @@
     letter-spacing: 1px;
     margin: 0;
 
-    color: #b94e75;
+    color: #4b2f7a;
     text-shadow: 2px 3px 0 rgba(255,255,255,.65);
     animation: none;
 }
@@ -520,7 +520,7 @@
     font-size: 13px;
     font-weight: 500;
     margin-top: 12px;
-    color: #89566a;
+    color: #4a3d6b;
     letter-spacing: 1px;
 }
 
@@ -533,14 +533,14 @@
     height: 105px;
     padding: 6px;
 
-    background: #fffaf9;
+    background: #f7f9ff;
     border-radius: 3px;
-    border: 1px solid #e7c2cb;
+    border: 1px solid #c6d6e3;
 
     transform: rotate(4deg);
 
     box-shadow:
-        0 5px 12px rgba(105,39,61,.18),
+        0 5px 12px rgba(64, 42, 102, 0.18),
         0 1px 3px rgba(0,0,0,.1);
 
     margin: 0 0 12px 12px;
@@ -581,7 +581,7 @@
     font-size: 8px;
     font-weight: 700;
     letter-spacing: 1.5px;
-    color: #a85e76;
+    color: #6586a1;
     transform: rotate(-4deg);
 }
 
@@ -606,7 +606,7 @@
     height: 34px;
     z-index: 2;
     color: rgba(255,255,255,.8);
-    filter: drop-shadow(0 2px 3px rgba(160,75,100,.15));
+    filter: drop-shadow(0 2px 3px rgba(84, 121, 152, 0.15));
 }
 
 .boxMail .boxMail-container .card1 .deco-shape.top-right-star {
@@ -633,7 +633,7 @@
     font-family: 'Inter', sans-serif;
     font-size: 9px;
     letter-spacing: 3px;
-    color: rgba(132,66,88,.65);
+    color: rgba(91, 69, 129, 0.65);
 }
 
 
@@ -647,16 +647,16 @@
     height: 100%;
     transform: none;
     /* Warm ruled paper so the letter reads like a real notebook page. */
-    background-color: #fff8e8;
+    background-color: #f1f6ff;
     background-image:
-        linear-gradient(90deg, transparent 0 38px, rgba(178, 73, 79, 0.35) 38px 39px, transparent 39px),
-        repeating-linear-gradient(180deg, transparent 0 31px, rgba(120, 100, 80, 0.18) 31px 32px);
+        linear-gradient(90deg, transparent 0 38px, rgba(83, 130, 167, 0.35) 38px 39px, transparent 39px),
+        repeating-linear-gradient(180deg, transparent 0 31px, rgba(95, 82, 118, 0.18) 31px 32px);
     border-radius: 3px 10px 10px 3px;
     transform-style: preserve-3d;
     transform-origin: left;
     transition: all 1s cubic-bezier(0.25, 0.8, 0.25, 1);
     /* Smoother transition */
-    box-shadow: inset 8px 0 18px rgba(90, 55, 45, 0.16), 0 12px 28px rgba(0, 0, 0, 0.35);
+    box-shadow: inset 8px 0 18px rgba(62, 47, 88, 0.16), 0 12px 28px rgba(0, 0, 0, 0.35);
     /* Subtle shadow near the spine */
 }
 
@@ -670,7 +670,7 @@
     /* High-quality ease-out */
     overflow: hidden;
     font-family: "Inter", sans-serif;
-    color: #4a3831;
+    color: #3b3249;
     border-radius: 10px;
     /* Rounded corners for the "floating" element */
     padding: 25px 26px 25px 52px;
@@ -699,10 +699,10 @@
     font-size: 34px;
     /* Big, friendly heading */
     margin-bottom: 15px;
-    color: #8b1a2b;
+    color: #703dae;
     text-shadow: none;
     /* Added a dotted line for separation */
-    border-bottom: 3px dashed rgba(139, 26, 43, 0.35);
+    border-bottom: 3px dashed rgba(112, 61, 174, 0.35);
 }
 
 /* --- H2: The main message content --- */
@@ -713,7 +713,7 @@
     line-height: 1.6;
     flex-grow: 1;
     overflow-y: auto;
-    color: #4a3831;
+    color: #3b3249;
     text-shadow: none;
 }
 
@@ -721,7 +721,7 @@
     font-family: 'Dancing Script', cursive;
     font-size: 26px;
     font-weight: bold;
-    color: #9b1f2d;
+    color: #703dae;
     margin-top: 15px;
     text-align: right;
     text-shadow: none;
@@ -733,7 +733,7 @@
 }
 
 .boxMail .boxMail-container .card2 .card2-message-text::-webkit-scrollbar-thumb {
-    background-color: rgba(139, 26, 43, 0.35);
+    background-color: rgba(112, 61, 174, 0.35);
     border-radius: 3px;
 }
 
@@ -766,8 +766,8 @@
 .boxMail .boxMail-container .card2 .card2-content .corner-ribbon.top-left {
     top: 0;
     left: 0;
-    border-top-color: rgba(139, 26, 43, 0.5);
-    border-left-color: rgba(139, 26, 43, 0.5);
+    border-top-color: rgba(112, 61, 174, 0.5);
+    border-left-color: rgba(112, 61, 174, 0.5);
     border-bottom-color: transparent;
     border-right-color: transparent;
 }
@@ -795,9 +795,9 @@
     background:
         radial-gradient(circle at 10% 20%, #fff 2px, transparent 0),
         radial-gradient(circle at 80% 50%, rgba(255, 255, 255, 0.8) 2px, transparent 0),
-        radial-gradient(circle at 50% 90%, rgba(155, 31, 45, 0.7) 1px, transparent 0),
-        radial-gradient(circle at 30% 60%, rgba(139, 26, 43, 0.4) 1px, transparent 0),
-        radial-gradient(circle at 70% 10%, rgba(155, 31, 45, 0.7) 2px, transparent 0);
+        radial-gradient(circle at 50% 90%, rgba(112, 61, 174, 0.7) 1px, transparent 0),
+        radial-gradient(circle at 30% 60%, rgba(112, 61, 174, 0.4) 1px, transparent 0),
+        radial-gradient(circle at 70% 10%, rgba(112, 61, 174, 0.7) 2px, transparent 0);
     background-size: 50px 50px;
     transform: rotate(1deg);
 }
@@ -822,7 +822,7 @@
 
     .boxMail .boxMail-container:hover {
         transform: rotate(-5deg);
-        filter: drop-shadow(0 0 10px #FF7882);
+        filter: drop-shadow(0 0 10px #8bc0ec);
     }
 
     .boxMail .boxMail-container .card2 h3 {
@@ -872,10 +872,10 @@
     z-index: 4;
     transform: translateX(-50%) rotate(-2deg);
     padding: 5px 14px;
-    border: 1px dashed rgba(120, 40, 55, 0.5);
+    border: 1px dashed rgba(70, 44, 116, 0.5);
     border-radius: 3px;
     background: rgba(255, 255, 255, 0.65);
-    color: #8b1a2b;
+    color: #703dae;
     font-family: 'Dancing Script', cursive;
     font-size: 20px;
     line-height: 1;

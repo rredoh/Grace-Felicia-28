@@ -130,26 +130,26 @@ const WishJar = () => (
     <defs>
       <linearGradient id="jarGlass" x1="0" x2="1">
         <stop offset="0" stopColor="#ffffff" stopOpacity="0.85" />
-        <stop offset="0.5" stopColor="#fdf2e2" stopOpacity="0.5" />
-        <stop offset="1" stopColor="#e7c6b4" stopOpacity="0.72" />
+        <stop offset="0.5" stopColor="#e8ecf7" stopOpacity="0.5" />
+        <stop offset="1" stopColor="#cbbcdf" stopOpacity="0.72" />
       </linearGradient>
       <linearGradient id="jarLid" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stopColor="#cf9665" />
-        <stop offset="1" stopColor="#8a5734" />
+        <stop offset="0" stopColor="#9475bf" />
+        <stop offset="1" stopColor="#553886" />
       </linearGradient>
       <clipPath id="jarClip">
         <path d="M60 66h100c6 0 10 5 10 11v168c0 13-11 24-24 24H74c-13 0-24-11-24-24V77c0-6 4-11 10-11z" />
       </clipPath>
     </defs>
 
-    <ellipse cx="110" cy="284" rx="64" ry="9" fill="rgba(90,50,40,.13)" />
+    <ellipse cx="110" cy="284" rx="64" ry="9" fill="rgba(59, 42, 88, 0.13)" />
     <rect x="70" y="32" width="80" height="22" rx="8" fill="url(#jarLid)" />
-    <rect x="76" y="51" width="68" height="8" rx="4" fill="#a9744a" />
+    <rect x="76" y="51" width="68" height="8" rx="4" fill="#74589b" />
     <path
       className="wish-jar__glass"
       d="M60 66h100c6 0 10 5 10 11v168c0 13-11 24-24 24H74c-13 0-24-11-24-24V77c0-6 4-11 10-11z"
       fill="url(#jarGlass)"
-      stroke="#d8b8a0"
+      stroke="#b9a8d0"
       strokeWidth="2"
     />
     <path d="M56 96h108" stroke="rgba(255,255,255,.85)" strokeWidth="3" strokeLinecap="round" />
@@ -157,14 +157,14 @@ const WishJar = () => (
     <g clipPath="url(#jarClip)">
       {/* Floating hearts */}
       {[
-        [72, 200, "#e98a94", "0s"],
-        [104, 236, "#d9b36c", "-1.1s"],
-        [138, 196, "#b45a67", "-2.3s"],
-        [86, 152, "#c98fa8", "-0.6s"],
-        [134, 140, "#e98a94", "-1.7s"],
-        [110, 112, "#d9b36c", "-2.8s"],
-        [148, 232, "#f1f0c3", "-0.3s"],
-        [78, 250, "#fff6e5", "-1.4s"],
+        [72, 200, "#93bddf", "0s"],
+        [104, 236, "#a075d1", "-1.1s"],
+        [138, 196, "#638bab", "-2.3s"],
+        [86, 152, "#95aec3", "-0.6s"],
+        [134, 140, "#93bddf", "-1.7s"],
+        [110, 112, "#a075d1", "-2.8s"],
+        [148, 232, "#d9cdf4", "-0.3s"],
+        [78, 250, "#ebeff9", "-1.4s"],
       ].map(([x, y, color, delay], i) => (
         <g
           key={i}
@@ -200,7 +200,7 @@ const WishJar = () => (
         >
           <path
             d={`M0 ${-size * 2} L${size * 0.5} ${-size * 0.5} L${size * 2} 0 L${size * 0.5} ${size * 0.5} L0 ${size * 2} L${-size * 0.5} ${size * 0.5} L${-size * 2} 0 L${-size * 0.5} ${-size * 0.5}Z`}
-            fill="#fff3c4"
+            fill="#d9e8ff"
           />
         </g>
       ))}

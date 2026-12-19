@@ -41,21 +41,21 @@
     pointer-events: none;
     visibility: hidden;
     opacity: 0;
-    background-color: #fdf8e9;
+    background-color: #f0f4ff;
     background-image:
         linear-gradient(90deg,
             transparent 0 22px,
-            rgba(178, 73, 79, 0.28) 22px 23px,
+            rgba(83, 130, 167, 0.28) 22px 23px,
             transparent 23px),
         repeating-linear-gradient(180deg,
             transparent 0 1.5rem,
-            rgba(120, 100, 80, 0.16) 1.5rem calc(1.5rem + 1px));
+            rgba(95, 82, 118, 0.16) 1.5rem calc(1.5rem + 1px));
     background-position: 0 0, 0 8px;
-    border: 1px solid #e3d7ba;
+    border: 1px solid #cdbde0;
     border-radius: 3px;
     box-shadow:
-        0 -2px 10px rgba(90, 55, 45, 0.12),
-        0 12px 26px rgba(90, 55, 45, 0.2);
+        0 -2px 10px rgba(62, 47, 88, 0.12),
+        0 12px 26px rgba(62, 47, 88, 0.2);
 }
 
 .small-rajib-paper-texture {
@@ -97,7 +97,7 @@
     font-family: "Dancing Script", "Sriracha", cursive;
     font-size: 0.86rem;
     line-height: 1.32rem;
-    color: #4a3831;
+    color: #241a33;
     opacity: 0;
 }
 
@@ -124,7 +124,7 @@
     margin-top: 0.05rem !important;
     font-size: 1.24rem;
     font-weight: 700;
-    color: #9b1f2d;
+    color: #703dae;
     transform: rotate(-2deg);
     transform-origin: left center;
 }
@@ -139,10 +139,10 @@
     width: 24px;
     height: 24px;
     padding: 0;
-    border: 1px solid rgba(120, 70, 60, 0.35);
+    border: 1px solid rgba(83, 63, 117, 0.35);
     border-radius: 50%;
-    background: rgba(255, 252, 242, 0.92);
-    color: #7a3a3a;
+    background: rgba(246, 248, 255, 0.95);
+    color: #523d77;
     font-family: "Inter", system-ui, sans-serif;
     font-size: 0.9rem;
     line-height: 1;
@@ -156,7 +156,7 @@
 }
 
 .small-rajib-paper-close:focus-visible {
-    outline: 2px solid #8b0000;
+    outline: 2px solid #6b3ba7;
     outline-offset: 2px;
 }
 
@@ -260,7 +260,7 @@
     cursor: pointer;
     pointer-events: auto;
     transform: translateX(-50%);
-    filter: drop-shadow(0 10px 14px rgba(74, 26, 29, 0.32));
+    filter: drop-shadow(0 10px 14px rgba(44, 28, 72, 0.32));
     -webkit-tap-highlight-color: transparent;
     animation: smallEnvelopeWiggle 3.2s ease-in-out infinite;
 }
@@ -271,7 +271,7 @@
 }
 
 .small-rajib-envelope:focus-visible {
-    outline: 3px solid #fff8f0;
+    outline: 3px solid #f4f6fb;
     outline-offset: 6px;
     border-radius: 8px;
 }
@@ -283,17 +283,17 @@
     display: block;
     overflow: hidden;
     border-radius: 5px;
-    background: linear-gradient(158deg, #ff9ea7 0%, #f47682 52%, #dd5564 100%);
+    background: linear-gradient(158deg, #acd2f1 0%, #83bae7 52%, #639ecf 100%);
     box-shadow:
         inset 0 0 0 1px rgba(255, 255, 255, 0.3),
-        inset 0 -8px 18px rgba(139, 42, 52, 0.18);
+        inset 0 -8px 18px rgba(79, 47, 134, 0.18);
 }
 
 .small-rajib-envelope-body::before {
     content: '';
     position: absolute;
     inset: 0;
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.02) 55%, rgba(139, 42, 52, 0.12));
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.02) 55%, rgba(79, 47, 134, 0.12));
     clip-path: polygon(0 0, 50% 58%, 100% 0, 100% 100%, 0 100%);
     pointer-events: none;
 }
@@ -303,8 +303,8 @@
     position: absolute;
     inset: 0;
     background:
-        linear-gradient(118deg, transparent 49.5%, rgba(139, 42, 52, 0.22) 49.7% 50.2%, transparent 50.5%),
-        linear-gradient(242deg, transparent 49.5%, rgba(139, 42, 52, 0.22) 49.7% 50.2%, transparent 50.5%);
+        linear-gradient(118deg, transparent 49.5%, rgba(79, 47, 134, 0.22) 49.7% 50.2%, transparent 50.5%),
+        linear-gradient(242deg, transparent 49.5%, rgba(79, 47, 134, 0.22) 49.7% 50.2%, transparent 50.5%);
     pointer-events: none;
 }
 
@@ -317,10 +317,10 @@
     height: 0;
     border-left: calc(var(--envelope-w) / 2) solid transparent;
     border-right: calc(var(--envelope-w) / 2) solid transparent;
-    border-top: calc(var(--envelope-h) * 0.48) solid #ff9ea7;
+    border-top: calc(var(--envelope-h) * 0.48) solid #acd2f1;
     transform: translateX(-50%);
     transform-origin: top center;
-    filter: drop-shadow(0 2px 2px rgba(139, 42, 52, 0.22));
+    filter: drop-shadow(0 2px 2px rgba(79, 47, 134, 0.22));
     transition: transform 0.45s ease, opacity 0.35s ease;
     backface-visibility: hidden;
 }
@@ -351,16 +351,16 @@
     height: 30px;
     transform: translateX(-50%);
     border-radius: 46% 54% 50% 50% / 52% 48% 52% 48%;
-    background: radial-gradient(circle at 35% 28%, #d32f3a 0%, #a80f1b 48%, #74040d 100%);
+    background: radial-gradient(circle at 35% 28%, #3f88c3 0%, #703dae 48%, #623699 100%);
     box-shadow:
         inset 0 2px 4px rgba(255, 255, 255, 0.35),
-        inset 0 -4px 7px rgba(60, 0, 0, 0.45),
-        0 4px 7px rgba(60, 0, 0, 0.35);
-    color: #ffdada;
+        inset 0 -4px 7px rgba(97, 53, 151, 0.45),
+        0 4px 7px rgba(97, 53, 151, 0.35);
+    color: #e3edf6;
     font-family: "Coiny", "Dancing Script", cursive;
     font-size: 0.9rem;
     line-height: 1;
-    text-shadow: 0 1px 1px rgba(60, 0, 0, 0.55);
+    text-shadow: 0 1px 1px rgba(97, 53, 151, 0.55);
     pointer-events: none;
 }
 
@@ -368,7 +368,7 @@
     content: '';
     position: absolute;
     inset: 4px;
-    border: 1px dashed rgba(255, 218, 218, 0.42);
+    border: 1px dashed rgba(227, 237, 246, 0.42);
     border-radius: 50%;
 }
 
@@ -386,9 +386,9 @@
     width: 42px;
     height: 42px;
     transform: rotate(-9deg);
-    border: 1.5px solid rgba(97, 45, 45, 0.5);
+    border: 1.5px solid rgba(65, 48, 94, 0.5);
     border-radius: 50%;
-    color: rgba(97, 45, 45, 0.72);
+    color: rgba(47, 27, 82, 0.85);
     font-family: "Inter", system-ui, sans-serif;
     line-height: 1.05;
     text-align: center;
@@ -408,7 +408,7 @@
 .small-rajib-postmark-ring {
     position: absolute;
     inset: 3px;
-    border: 1px dashed rgba(97, 45, 45, 0.4);
+    border: 1px dashed rgba(65, 48, 94, 0.4);
     border-radius: 50%;
 }
 
@@ -424,10 +424,10 @@
     height: 35px;
     padding: 2px;
     transform: rotate(3deg);
-    background: #fffdf4;
-    border: 1px dashed #b98d8d;
-    box-shadow: 0 1px 2px rgba(97, 45, 45, 0.25);
-    color: #9b1f2d;
+    background: #f6f8ff;
+    border: 1px dashed #8fa5b7;
+    box-shadow: 0 1px 2px rgba(65, 48, 94, 0.25);
+    color: #703dae;
     font-family: "Inter", system-ui, sans-serif;
     font-size: 0.3rem;
     font-weight: 700;
@@ -448,8 +448,8 @@
     z-index: 2;
     display: flex;
     flex-direction: column;
-    color: #fff8f0;
-    text-shadow: 0 1px 1px rgba(120, 30, 40, 0.35);
+    color: #2f1b52;
+    text-shadow: 0 1px 1px rgba(255, 255, 255, 0.45);
 }
 
 .small-rajib-address-to {

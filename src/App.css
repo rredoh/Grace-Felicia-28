@@ -9,13 +9,13 @@
 }
 
 :root {
-    --color-pink: #feecea;
+    --color-pink: #f0f4f8;
     --color-white: #fff;
     --color-black: #333;
-    --color-text-pink: #FF7882;
-    --color-heart: #FF7882;
-    --color-bg-letter: #fff8e4;
-    --color-border: #DACCBF;
+    --color-text-pink: #8bc0ec;
+    --color-heart: #8bc0ec;
+    --color-bg-letter: #edf4ff;
+    --color-border: #cbc2d7;
 }
 
 body {
@@ -127,15 +127,15 @@ body {
 }
 
 #btn__letter:hover {
-    border-color: var(--color-heart);
-    background-color: var(--color-heart);
+    border-color: #6b3ba7;
+    background-color: #6b3ba7;
     color: #fff;
     box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
 }
 
 #FromRexon:hover {
-    border-color: var(--color-heart);
-    background-color: var(--color-heart);
+    border-color: #6b3ba7;
+    background-color: #6b3ba7;
     color: #fff;
     box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
 }
@@ -385,7 +385,7 @@ body {
     background-blend-mode: multiply;
     border-radius: 50%;
     border: 5px solid var(--color-black);
-    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2), inset 0 0 14px rgba(139, 26, 43, 0.25);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2), inset 0 0 14px rgba(112, 61, 174, 0.25);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -401,7 +401,7 @@ body {
     height: 40px;
     border-radius: 50%;
     border: 2px solid var(--color-black);
-    background: radial-gradient(circle at 35% 28%, #fff8f0, #ffd9de 72%, #f4a9b5);
+    background: radial-gradient(circle at 35% 28%, #f4f6fb, #e2edf6 72%, #b1d2ed);
     box-shadow: 0 3px 7px rgba(0, 0, 0, 0.25);
 }
 
@@ -428,7 +428,7 @@ body {
     text-transform: uppercase;
     font-size: 0.62rem;
     letter-spacing: 0.02em;
-    color: #3b1a1e;
+    color: #271c39;
 }
 
 .fa-heart {
@@ -562,6 +562,17 @@ body {
     position: absolute;
     right: 0;
     bottom: -10px;
+}
+
+.flag__birthday img,
+.title .hat img,
+.right .balloon_one img,
+.right .balloon_two img,
+.decorate_flower--one img,
+.decorate_flower--two img,
+.decorate_flower--three img,
+.decorate_bottom img {
+    filter: hue-rotate(220deg) saturate(0.72);
 }
 
 .decorate_flower--one {
