@@ -9,7 +9,7 @@
  *
  *  Quick checklist when reusing this for someone else:
  *   1. Update `person` and `sender`.
- *   2. Replace the photo in `src/assets/orihime.jpg` (or change `person.photo`).
+ *   2. Replace the profile photo in `public/photos/` (or change `person.photo`).
  *   3. Rewrite `littleLetter`, `bigLetter` and `loveNotes`.
  *   4. Edit `memories` and `timeline`.
  *   5. Optionally change `scrapbook.title` and `scrapbook.intro`.
@@ -19,7 +19,6 @@
  * ============================================================================
  */
 
-import portrait from '../assets/orihime.jpg';
 import stamp from '../assets/love.png';
 
 /* ---------------------------------------------------------------------------
@@ -31,8 +30,8 @@ export const person = {
   shortName: 'Grace',
   age: 28,
   birthday: '16 December',
-  photo: portrait,
-  photoAlt: 'A portrait of Grace',
+  photo: '/photos/20260221_093210.jpg',
+  photoAlt: 'Grace in a tiara and gown holding a bouquet',
 };
 
 export const sender = {
